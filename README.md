@@ -1,4 +1,5 @@
-# POWER BI SALES DASHBOARD
+# TEJASVI MISHRA - POWER BI SALES DASHBOARD
+
 
 ---
 
@@ -107,11 +108,30 @@ Enhances the Order by Category clustered bar chart, providing additional details
 
 ---
 
+## 🎨 Premium Custom Color Themes
+This project includes two custom-designed, professional themes for Power BI to instantly transform the visual appearance and color scheme of your dashboard:
+
+1. **Midnight Aurora (Dark)**: Deep slate backgrounds with vibrant teal, cyan, blue, purple, and magenta accents. Great for a premium modern and tech-focused look.
+2. **Executive Slate (Light)**: A clean, corporate slate-white theme with high-contrast indigo and amber accents. Perfect for clean business reports.
+
+### 📥 How to Import and Apply the Theme:
+1. Open **Power BI Desktop** and open your dashboard file [Tejasvi_Mishra_Sales_Dashboard.pbix](file:///c:/Users/mishr/Desktop/powerbiprejct/dashboard/Tejasvi_Mishra_Sales_Dashboard.pbix).
+2. Go to the **View** tab in the top menu ribbon.
+3. In the **Themes** section, click the dropdown arrow to expand the list of themes.
+4. Click **Browse for themes** at the bottom of the list.
+5. Navigate to the `themes/` directory inside this project and select either:
+   * [Tejasvi_Mishra_Midnight_Aurora_Dark_Theme.json](file:///c:/Users/mishr/Desktop/powerbiprejct/themes/Tejasvi_Mishra_Midnight_Aurora_Dark_Theme.json)
+   * [Tejasvi_Mishra_Executive_Slate_Light_Theme.json](file:///c:/Users/mishr/Desktop/powerbiprejct/themes/Tejasvi_Mishra_Executive_Slate_Light_Theme.json)
+6. Click **Open**. Your entire dashboard's background, colors, borders, titles, and fonts will automatically adapt to your chosen premium style!
+
+---
+
 ## 🛠️ Tools Stack
 - Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
 - Microsoft Excel (to see raw data)
+
 
 ---
 
