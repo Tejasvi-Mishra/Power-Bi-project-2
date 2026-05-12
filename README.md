@@ -25,6 +25,40 @@ This dashboard transforms millions of rows of raw retail data into an interactiv
 
 ---
 
+## 🖼️ Interactive Dashboard Showcase
+
+Below is a visual walkthrough of the customized, enterprise-grade sales intelligence dashboard:
+
+### 📌 1. Executive Summary Page
+A high-level view showing total revenue, profit, orders, and return rates, along with weekly revenue trends and performance KPIs.
+![Executive Dashboard](screenshots/01-exec-dashboard.jpg)
+
+### 🗺️ 2. Global Map Page
+Geospatial distribution of total sales volume and order density across continents.
+![Map Dashboard](screenshots/02-map-dashboard.jpg)
+
+### 📦 3. Product Details Page (Drill-Through)
+Deep-dive product metrics showing monthly orders, product return rates, and revenue performance vs. set targets.
+![Product Dashboard](screenshots/03-product-details-dashboard.jpg)
+
+### 👥 4. Customer Segmentation Page
+Interactive demographics analyzing unique customer counts, revenue per customer, and purchases by income bracket or occupation.
+![Customer Dashboard](screenshots/04-customer-details-dashboard.jpg)
+
+### ⚡ Dynamic Micro-Animations & Custom Bookmarks
+To enhance user engagement and visual appeal, the report incorporates smooth transitions, drill-through cards, and sliding filter menus:
+
+* **Slide-out Filter Slicer Pane:**
+  ![Slicer Pane](screenshots/slicer-pane.gif)
+* **Interactive Page-to-Page Navigation:**
+  ![Page Navigation](screenshots/page-navigation.gif)
+* **Product Drill-Through Actions:**
+  ![Drill Through](screenshots/drill-through.gif)
+* **Hover Custom Tooltips:**
+  ![Custom Tooltips](screenshots/05-custom-tooltip.jpg)
+
+---
+
 ## 📐 Data Architecture & Snowflake Schema
 
 A well-modeled dataset is the cornerstone of database performance. This project implements an optimized **Snowflake Schema** ensuring maximum query efficiency, clean cross-filter propagation, and logical structural integrity.
